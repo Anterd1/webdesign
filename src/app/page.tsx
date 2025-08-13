@@ -1,6 +1,3 @@
-import Image from 'next/image'
-import Link from 'next/link'
-
 export default function Home() {
   return (
     <main className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900">
@@ -203,7 +200,7 @@ export default function Home() {
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Our Portfolio</h2>
             <p className="text-xl text-gray-300 max-w-2xl mx-auto">
-              Explore some of our recent projects and see how we've helped businesses succeed online
+              Explore some of our recent projects and see how we&apos;ve helped businesses succeed online
             </p>
           </div>
           
@@ -241,7 +238,7 @@ export default function Home() {
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">Ready to Get Started?</h2>
           <p className="text-xl text-gray-300 mb-12">
-            Let's discuss your project and turn your vision into reality. 
+            Let&apos;s discuss your project and turn your vision into reality. 
             Get in touch with us today for a free consultation.
           </p>
           
